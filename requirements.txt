@@ -1,0 +1,28 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Config / validation
+pydantic[email]==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+
+# LangGraph agent + checkpointer
+langgraph==0.2.60
+langgraph-checkpoint-postgres==2.0.9
+langchain-core==0.3.28
+langchain-openai==0.2.14
+
+# HTTP client (LandingAI, Vocal Bridge)
+httpx==0.28.1
+
+# Notifications (SMTP is stdlib; email templating optional)
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
